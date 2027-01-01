@@ -1,0 +1,295 @@
+{
+ "id": "2027-04",
+ "from": "2027-04-01",
+ "cards": [
+  [
+   "forecast",
+   "dự báo",
+   "/ˈfɔːkɑːst/",
+   "The forecast says it will rain tonight.",
+   "I check the weather forecast every morning.",
+   "prediction;outlook",
+   "forecast (n/v) · forecaster (n)"
+  ],
+  [
+   "humid",
+   "ẩm, nồm",
+   "/ˈhjuːmɪd/",
+   "Summers here are hot and humid.",
+   "It feels humid just before a storm.",
+   "damp;sticky",
+   "humidity (n) · humidifier (n)"
+  ],
+  [
+   "pour with rain",
+   "mưa như trút",
+   "/pɔː wɪð ˈreɪn/",
+   "It poured with rain all afternoon.",
+   "Take an umbrella, it's going to pour with rain.",
+   "rain heavily",
+   "pour (v) · trái nghĩa: clear up"
+  ],
+  [
+   "drought",
+   "hạn hán",
+   "/draʊt/",
+   "The drought lasted for two years.",
+   "Farmers lost their crops during the drought.",
+   "dry spell",
+   "droughts (số nhiều)"
+  ],
+  [
+   "breathtaking",
+   "đẹp đến nghẹt thở",
+   "/ˈbreθteɪkɪŋ/",
+   "The view from the top is breathtaking.",
+   "We saw a breathtaking sunset over the lake.",
+   "stunning;spectacular",
+   "breath (n) · breathtakingly (adv)"
+  ],
+  [
+   "wildlife",
+   "động vật hoang dã",
+   "/ˈwaɪldlaɪf/",
+   "The park protects local wildlife.",
+   "Plastic bags are dangerous for wildlife.",
+   "wild animals",
+   "wild (adj) · wilderness (n)"
+  ],
+  [
+   "endangered",
+   "có nguy cơ tuyệt chủng",
+   "/ɪnˈdeɪndʒəd/",
+   "Tigers are an endangered species.",
+   "The island is home to several endangered birds.",
+   "at risk",
+   "danger (n) · endanger (v) · dangerous (adj)"
+  ],
+  [
+   "get away from it all",
+   "đi trốn khỏi bộn bề",
+   "/ɡet əˈweɪ frəm ɪt ɔːl/",
+   "We went to the mountains to get away from it all.",
+   "Sometimes I just want to get away from it all.",
+   "take a break;escape",
+   "getaway (n)"
+  ]
+ ],
+ "chu_de": "Thiên nhiên & thời tiết",
+ "doc": {
+  "lv": 2,
+  "ti": "Waiting for the rain",
+  "text": "In my grandfather's village, everyone talks about the sky. He can look at the clouds in the morning and tell you when the rain will come. Usually he is right, and the forecast on my phone is wrong. I once asked him how he does it. He said the ants move their eggs, the swallows fly low, and his left knee begins to hurt. My phone has a satellite, but it does not have a knee. When the first drops finally fall, he takes his chair outside and simply listens.",
+  "q": [
+   [
+    "What can the grandfather do?",
+    [
+     "Repair phones",
+     "Predict the rain",
+     "Catch birds"
+    ],
+    1
+   ],
+   [
+    "Which sign does he mention?",
+    [
+     "His knee hurts",
+     "The river rises",
+     "The dogs bark"
+    ],
+    0
+   ],
+   [
+    "What does he do when the rain starts?",
+    [
+     "He closes the windows",
+     "He calls his family",
+     "He sits outside and listens"
+    ],
+    2
+   ]
+  ]
+ },
+ "film": {
+  "ti": "The camping trip",
+  "vi": "Chuyến cắm trại",
+  "bg": "living",
+  "cast": "ACD",
+  "d": [
+   [
+    "D",
+    "Right. Tent, torch, sleeping bags. We are ready for the wild.",
+    "Rồi. Lều, đèn pin, túi ngủ. Ta sẵn sàng cho chốn hoang dã.",
+    "smile"
+   ],
+   [
+    "A",
+    "Tom, we're in the living room.",
+    "Tom, mình đang ở phòng khách.",
+    "flat"
+   ],
+   [
+    "D",
+    "It's called practice. Real campers practise.",
+    "Cái này gọi là tập dượt. Dân cắm trại thứ thiệt đều tập.",
+    "smile"
+   ],
+   [
+    "C",
+    "Why is there a saucepan in my sleeping bag?",
+    "Sao trong túi ngủ của tôi lại có cái nồi?",
+    "doubt"
+   ],
+   [
+    "D",
+    "In case of bears.",
+    "Phòng khi gặp gấu.",
+    "flat"
+   ],
+   [
+    "C",
+    "What am I supposed to do, cook for them?",
+    "Tôi phải làm gì, nấu ăn cho chúng à?",
+    "doubt"
+   ],
+   [
+    "A",
+    "Has anyone checked the forecast for Saturday?",
+    "Có ai xem dự báo thứ Bảy chưa?",
+    "doubt"
+   ],
+   [
+    "D",
+    "Sunny, with a small chance of a storm.",
+    "Nắng, có chút khả năng bão.",
+    "smile"
+   ],
+   [
+    "C",
+    "How small?",
+    "Chút là bao nhiêu?",
+    "worry"
+   ],
+   [
+    "D",
+    "Ninety per cent.",
+    "Chín mươi phần trăm.",
+    "worry"
+   ],
+   [
+    "A",
+    "That isn't small. That's nearly all of it.",
+    "Thế đâu phải chút. Gần như toàn bộ rồi.",
+    "worry"
+   ],
+   [
+    "C",
+    "I have a better idea. We leave the tent right here.",
+    "Tôi có ý hay hơn. Cứ để lều ngay đây.",
+    "smile"
+   ],
+   [
+    "D",
+    "In the living room? For the whole weekend?",
+    "Trong phòng khách? Cả cuối tuần?",
+    "doubt"
+   ],
+   [
+    "C",
+    "No bears, no storm, and the fridge is ten steps away.",
+    "Không gấu, không bão, và tủ lạnh cách mười bước chân.",
+    "smile"
+   ],
+   [
+    "A",
+    "I'll turn off the lights. You can do the stars.",
+    "Tôi tắt đèn nhé. Cậu lo phần sao trời.",
+    "smile"
+   ],
+   [
+    "D",
+    "I suppose I could hold the torch.",
+    "Chắc tôi cầm đèn pin cũng được.",
+    "flat"
+   ],
+   [
+    "A",
+    "Listen. Can you hear that?",
+    "Nghe kìa. Có nghe thấy không?",
+    "doubt"
+   ],
+   [
+    "C",
+    "It's Ben, opening the cheese.",
+    "Là Ben, đang mở phô mai.",
+    "flat"
+   ],
+   [
+    "D",
+    "At last. Real wildlife.",
+    "Cuối cùng cũng có. Động vật hoang dã thật.",
+    "smile"
+   ]
+  ],
+  "k": [
+   [
+    "In case of bears",
+    "phòng khi có gấu (in case of + danh từ)"
+   ],
+   [
+    "supposed to do",
+    "phải làm, được cho là phải làm"
+   ],
+   [
+    "a small chance of",
+    "có chút khả năng xảy ra"
+   ],
+   [
+    "At last",
+    "cuối cùng thì cũng"
+   ]
+  ]
+ },
+ "dict": {
+  "ant": "con kiến",
+  "bear": "con gấu",
+  "begin": "bắt đầu",
+  "bird": "con chim",
+  "camper": "người cắm trại",
+  "cent": "xu; (per cent) phần trăm",
+  "chance": "khả năng; cơ hội",
+  "cloud": "đám mây",
+  "crop": "mùa màng",
+  "dangerous": "nguy hiểm",
+  "everyone": "mọi người",
+  "fly": "bay",
+  "hot": "nóng",
+  "island": "hòn đảo",
+  "knee": "đầu gối",
+  "mountain": "ngọn núi",
+  "ninety": "chín mươi",
+  "per": "mỗi",
+  "plastic": "nhựa",
+  "pour": "rót; mưa như trút",
+  "ready": "sẵn sàng",
+  "satellite": "vệ tinh",
+  "several": "một vài",
+  "sign": "dấu hiệu; biển báo",
+  "sometimes": "thỉnh thoảng",
+  "species": "loài",
+  "star": "ngôi sao",
+  "step": "bước chân",
+  "storm": "cơn bão",
+  "sunny": "có nắng",
+  "sunset": "hoàng hôn",
+  "suppose": "cho là",
+  "swallow": "chim én; nuốt",
+  "tent": "cái lều",
+  "tiger": "con hổ",
+  "tonight": "tối nay",
+  "top": "đỉnh",
+  "torch": "đèn pin",
+  "umbrella": "cái ô",
+  "wild": "hoang dã"
+ }
+}
